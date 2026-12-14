@@ -20,7 +20,7 @@
 
 ---
 
-## Latest Official Downloads (`v2026.12.14`)
+## Latest Official Downloads (`v2026.12.15`)
 
 All packages include **20 staff + 1 device free evaluation mode** out of the box with no outbound internet required.
 
@@ -41,7 +41,7 @@ All packages include **20 staff + 1 device free evaluation mode** out of the box
 | **Native Rust + PostgreSQL 17** | Sub-second payroll & attendance calculation across thousands of employees with minimal RAM footprint |
 | **Bilingual Global & Domestic Editions** | Instant `EN / 中文` switch · Integrations for **Microsoft Entra ID, Google Workspace, Slack, BambooHR, Workday** (Global) and **DingTalk, WeCom, Feishu, Hikvision, K230** (Domestic) |
 | **Biometric & Edge Vision Terminals** | Dual IR+RGB liveness terminals, K230 RTSP walk-by face recognition, offline edge punch queueing, and 3-way sign-back |
-| **Complete Attendance Engine** | Shift templates, flexible/overnight/cross-day rules, shift matrix & holiday calendars, leave/overtime/retroactive approvals, daily & monthly attendance summaries, anomaly tracking, and payroll exports |
+| **Complete Attendance Engine** | Shift templates, flexible/overnight/cross-day rules, shift matrix & holiday calendars, leave/overtime/retroactive approvals, daily & monthly attendance summaries, anomaly tracking, payroll exports, and **Stranger Capture Management** (photo wall/list, opt-in punch backfill, unmatched review queue & 180-day auto-retention) |
 | **Safe Air-Gapped Upgrades & Rollback** | Lightweight delta upgrade packages for both Linux Docker (`~21 MB`) and Windows (`~8.5 MB`) with SHA-256 verification, pre-upgrade dual snapshots, homepage & asset health verification, automatic failure rollback, and one-command manual rollback |
 
 ---
